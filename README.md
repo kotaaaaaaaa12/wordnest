@@ -47,6 +47,12 @@ The shipped configuration intentionally omits a database ID to enable automatic 
 
 Keep the same binding/database for later deployments to preserve word sets. If auto-provisioning is unavailable for your account or token, create a D1 database in the dashboard, then use the explicit binding above. Do not change the database just to update application code.
 
+## Menu
+
+- **Wide screens (over 1150 px):** the side menu collapses to an icon bar with the round button on its edge. The choice is saved in the browser.
+- **Tablets (761–1150 px):** the menu starts as an icon bar. The button opens it over the page; tap outside, press Escape, or pick a page to close it.
+- **Phones (760 px and below):** the menu sits behind the button in the top bar and opens as a list. It stays hidden during practice.
+
 ## Study and appearance
 
 - Navigation: Practice → Statistics → Rankings → Guide → Changelog. Administrator mode adds Edit and Administration.

@@ -1,6 +1,27 @@
 // Release notes are listed newest first. Reconstructed entries use editorial version numbers, not verified release tags.
 export const releaseHistory = [
   {
+    "version": "2.7.0",
+    "en": {
+      "title": "Collapsible menu",
+      "changes": [
+        "On wide screens, the side menu can be collapsed to an icon bar with the round button on its edge. Your choice is remembered.",
+        "On tablets, the menu starts as an icon bar and opens over the page when you tap the button. Tap outside, press Escape, or choose a page to close it.",
+        "On phones, the menu is hidden behind a button in the top bar and opens as a list. It closes after you choose a page.",
+        "The menu button is hidden during phone practice, as before."
+      ]
+    },
+    "ja": {
+      "title": "メニューの開閉",
+      "changes": [
+        "広い画面では、サイドメニューの端にある丸いボタンで、アイコンだけの細いバーに折りたためます。状態は記憶されます。",
+        "タブレットでは、メニューはアイコンだけのバーで始まり、ボタンを押すと画面の上に重ねて開きます。外側をタップするかEscキーを押すか、ページを選ぶと閉じます。",
+        "スマホでは、メニューは上のバーのボタンに隠れていて、押すと一覧で開きます。ページを選ぶと自動で閉じます。",
+        "スマホの学習中は、これまで通りメニューボタンを表示しません。"
+      ]
+    }
+  },
+  {
     "version": "2.6.2",
     "en": {
       "title": "Earlier development history",
