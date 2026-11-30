@@ -1,6 +1,23 @@
 // Release notes are listed newest first. Reconstructed entries use editorial version numbers, not verified release tags.
 export const releaseHistory = [
   {
+    "version": "2.7.1",
+    "en": {
+      "title": "Menu fits short screens",
+      "changes": [
+        "On short screens, the Account, Settings, and companion app buttons at the bottom of the menu become a small row of icons, and menu items sit closer together, so Administration and the other items are reachable without scrolling the menu.",
+        "The companion app link now shows its name as a tooltip when only its icon is visible."
+      ]
+    },
+    "ja": {
+      "title": "低い画面でもメニューが収まるように",
+      "changes": [
+        "画面の高さが低いとき、メニュー下部のアカウント・設定・別アプリへのボタンを小さなアイコンの横並びにし、メニュー項目の間隔も詰めました。管理画面などの項目を、メニューをスクロールせずに押せます。",
+        "アイコンだけが見えているとき、別アプリへのリンクにマウスを乗せると名前が表示されるようにしました。"
+      ]
+    }
+  },
+  {
     "version": "2.7.0",
     "en": {
       "title": "Collapsible menu",

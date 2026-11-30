@@ -45,6 +45,7 @@ function createLink(className, label, ariaLabel) {
   link.target = '_blank';
   link.rel = 'noopener noreferrer';
   link.setAttribute('aria-label', ariaLabel);
+  link.title = label;
   link.insertAdjacentHTML('beforeend', ICON);
   link.append(label);
   return link;
