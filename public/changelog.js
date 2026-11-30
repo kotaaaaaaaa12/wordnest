@@ -1,6 +1,23 @@
 // Release notes are listed newest first. Reconstructed entries use editorial version numbers, not verified release tags.
 export const releaseHistory = [
   {
+    "version": "2.7.3",
+    "en": {
+      "title": "Menu animation and icon",
+      "changes": [
+        "On tablets, the menu now widens and narrows with a short animation, and the menu button uses the same » and « arrows as wide screens instead of the three-line icon.",
+        "On phones, the menu list now drops in smoothly. Animations are skipped if your device is set to reduce motion."
+      ]
+    },
+    "ja": {
+      "title": "メニューのアニメーションとアイコン",
+      "changes": [
+        "タブレットでメニューを開閉するとき、短いアニメーションで広がったり縮んだりするようにしました。メニューボタンも、三本線ではなく、広い画面と同じ「»」「«」の矢印にしました。",
+        "スマホでは、メニューの一覧がなめらかに降りてくるようにしました。端末が動きを減らす設定のときは、アニメーションを省きます。"
+      ]
+    }
+  },
+  {
     "version": "2.7.2",
     "en": {
       "title": "Menu buttons stay in a list",

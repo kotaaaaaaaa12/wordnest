@@ -206,17 +206,15 @@ select:focus,select:focus-visible,select:active{border-color:var(--line);outline
   .nav a{justify-content:center;padding:13px 0}
   .nav-label{display:none}
   .settings-trigger{justify-content:center;gap:0;padding:12px 0;font-size:0}
-  .nav-toggle .i-collapse{display:none}
-  .nav-toggle .i-menu{display:inline-flex}
-  .app-shell.nav-open .sidebar{position:fixed;left:0;top:0;z-index:60;width:244px;align-items:stretch;padding:30px 18px;background:var(--paper);box-shadow:0 0 44px rgba(0,0,0,.28)}
-  .nav-open .nav-toggle{top:31px}
-  .nav-open .nav-toggle .i-collapse{display:inline-flex}
-  .nav-open .nav-toggle .i-menu{display:none}
-  .nav-open .brand{font-size:23px;gap:10px}
-  .nav-open .nav a{justify-content:flex-start;padding:13px 15px}
-  .nav-open .nav-label{display:inline}
-  .nav-open .settings-trigger{justify-content:flex-start;gap:11px;padding:12px 14px;font-size:13px}
-  .nav-open .nav-backdrop{display:block;position:fixed;inset:0;z-index:55;background:rgba(0,0,0,.35)}
+  .nav-toggle .i-collapse{transform:rotate(180deg)}
+  .app-shell:is(.nav-open,.nav-closing) .sidebar{position:fixed;left:0;top:0;z-index:60;width:244px;align-items:stretch;padding:30px 18px;background:var(--paper);box-shadow:0 0 44px rgba(0,0,0,.28)}
+  :is(.nav-open,.nav-closing) .nav-toggle{top:31px}
+  .nav-open .nav-toggle .i-collapse{transform:none}
+  :is(.nav-open,.nav-closing) .brand{font-size:23px;gap:10px}
+  :is(.nav-open,.nav-closing) .nav a{justify-content:flex-start;padding:13px 15px}
+  :is(.nav-open,.nav-closing) .nav-label{display:inline}
+  :is(.nav-open,.nav-closing) .settings-trigger{justify-content:flex-start;gap:11px;padding:12px 14px;font-size:13px}
+  :is(.nav-open,.nav-closing) .nav-backdrop{display:block;position:fixed;inset:0;z-index:55;background:rgba(0,0,0,.35)}
 }
 @media(max-width:760px){
   .sidebar-head{grid-column:1;grid-row:1;justify-content:flex-start;min-width:0}
@@ -257,4 +255,24 @@ select:focus,select:focus-visible,select:active{border-color:var(--line);outline
   .app-shell .sidebar-bottom{gap:3px}
   .app-shell .settings-trigger{padding-top:6px;padding-bottom:6px}
   .app-shell .nav-toggle{top:9px}
+}
+
+/* Menu animation: the tablet menu widens from the icon bar; the phone list drops in */
+@keyframes navReveal{from{clip-path:inset(0 calc(100% - 104px) 0 0)}to{clip-path:inset(0 -70px 0 0)}}
+@keyframes navHide{from{clip-path:inset(0 -70px 0 0)}to{clip-path:inset(0 calc(100% - 104px) 0 0)}}
+@keyframes navHandleIn{from{transform:translateX(-164px)}to{transform:none}}
+@keyframes navHandleOut{from{transform:none}to{transform:translateX(-164px)}}
+@keyframes navFadeIn{from{opacity:0}to{opacity:1}}
+@keyframes navFadeOut{from{opacity:1}to{opacity:0}}
+@keyframes navDrop{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:no-preference) and (min-width:761px) and (max-width:1150px){
+  .app-shell.nav-open .sidebar{animation:navReveal .26s cubic-bezier(.2,.8,.2,1)}
+  .app-shell.nav-open .nav-toggle{animation:navHandleIn .26s cubic-bezier(.2,.8,.2,1)}
+  .app-shell.nav-open .nav-backdrop{animation:navFadeIn .26s ease-out}
+  .app-shell.nav-closing .sidebar{animation:navHide .22s ease-in forwards}
+  .app-shell.nav-closing .nav-toggle{animation:navHandleOut .22s ease-in forwards}
+  .app-shell.nav-closing .nav-backdrop{animation:navFadeOut .22s ease-in forwards}
+}
+@media(prefers-reduced-motion:no-preference) and (max-width:760px){
+  .app-shell.nav-open .sidebar .nav{animation:navDrop .18s ease-out}
 }
