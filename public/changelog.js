@@ -1,6 +1,21 @@
 // Release notes are listed newest first. Reconstructed entries use editorial version numbers, not verified release tags.
 export const releaseHistory = [
   {
+    "version": "2.7.2",
+    "en": {
+      "title": "Menu buttons stay in a list",
+      "changes": [
+        "On short screens such as an iPad in landscape, the companion app, Account, and Settings buttons stay in a vertical list with their names, and the menu spacing is tightened so Administration is still reachable without scrolling."
+      ]
+    },
+    "ja": {
+      "title": "メニューのボタンを縦並びのまま表示",
+      "changes": [
+        "iPadを横向きにしたときなど、画面が低いときでも、別アプリへのリンク・アカウント・設定のボタンを名前付きの縦並びのまま表示します。メニューの間隔を詰めて、管理画面もスクロールせずに押せます。"
+      ]
+    }
+  },
+  {
     "version": "2.7.1",
     "en": {
       "title": "Menu fits short screens",

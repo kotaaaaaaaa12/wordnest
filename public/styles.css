@@ -231,31 +231,23 @@ select:focus,select:focus-visible,select:active{border-color:var(--line);outline
   .app-shell .nav a svg{width:18px;height:18px}
 }
 
-/* Short screens: keep every menu item reachable without scrolling the menu */
+/* Short screens: tighter spacing so every menu item and the three bottom buttons fit without scrolling the menu */
 @media(min-width:761px) and (max-height:820px){
+  .app-shell .sidebar{padding-top:24px;padding-bottom:20px;gap:14px}
   .app-shell .nav{gap:4px}
   .app-shell .nav a{padding-top:10px;padding-bottom:10px}
-  .app-shell .sidebar-bottom{gap:8px}
-  .app-shell .settings-trigger{padding-top:10px;padding-bottom:10px}
-}
-@media(min-width:1151px) and (max-height:820px){
-  .app-shell:not(.nav-collapsed) .sidebar-bottom{display:flex}
-  .app-shell:not(.nav-collapsed) .settings-trigger{flex:1;justify-content:center;gap:0;padding:10px 0;font-size:0}
-}
-@media(min-width:761px) and (max-width:1150px) and (max-height:820px){
-  .app-shell.nav-open .sidebar-bottom{display:flex}
-  .app-shell.nav-open .settings-trigger{flex:1;justify-content:center;gap:0;padding:10px 0;font-size:0}
+  .app-shell .sidebar-bottom{gap:6px}
+  .app-shell .settings-trigger{padding-top:8px;padding-bottom:8px}
+  .app-shell .nav-toggle{top:27px}
 }
 @media(min-width:761px) and (max-height:620px){
   .app-shell .nav a{padding-top:8px;padding-bottom:8px}
-  .app-shell .sidebar-bottom{gap:6px}
-  .app-shell .settings-trigger{padding-top:8px;padding-bottom:8px}
 }
 @media(min-width:761px) and (max-height:520px){
   .app-shell .sidebar{padding-top:14px;padding-bottom:12px}
-  .app-shell .nav{gap:2px}
   .app-shell .nav a{padding-top:6px;padding-bottom:6px}
-  .app-shell .nav-toggle{top:12px}
+  .app-shell .settings-trigger{padding-top:6px;padding-bottom:6px}
+  .app-shell .nav-toggle{top:17px}
 }
 @media(min-width:761px) and (max-height:460px){
   .app-shell .brand{display:none}
@@ -264,4 +256,5 @@ select:focus,select:focus-visible,select:active{border-color:var(--line);outline
   .app-shell .nav a{padding-top:4px;padding-bottom:4px}
   .app-shell .sidebar-bottom{gap:3px}
   .app-shell .settings-trigger{padding-top:6px;padding-bottom:6px}
+  .app-shell .nav-toggle{top:9px}
 }

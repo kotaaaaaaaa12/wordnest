@@ -1,4 +1,4 @@
-const APP_VERSION = '2.7.1';
+const APP_VERSION = '2.7.2';
 import { releaseHistory } from './changelog.js?v=2.6.2-b17d83728acbc4d2';
 import { AccountClient } from './accounts.js?v=2.6.2-b17d83728acbc4d2';
 import { RankingClient, rankingMetrics } from './rankings.js?v=2.6.2-b17d83728acbc4d2';
